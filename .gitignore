@@ -1,0 +1,11 @@
+.DS_Store
+.wrangler/
+.~lock*
+*.tmp
+*.docx
+*.pdf
+*.py
+package.json
+ncpalmerpack-website-text.txt
+preview-page-1.jpg
+images/preview-*.png
